@@ -1,0 +1,14 @@
+{
+  "name": "repozero",
+  "version": "1.0.0",
+  "description": "Integration test fixture — intentionally vulnerable dependencies",
+  "private": true,
+  "dependencies": {
+    "tough-cookie": "2.5.0",
+    "lodash": "4.17.20",
+    "jsonwebtoken": "8.5.1",
+    "semver": "6.3.0",
+    "minimist": "1.2.5",
+    "express": "4.17.1"
+  }
+}
